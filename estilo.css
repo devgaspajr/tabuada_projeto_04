@@ -1,0 +1,143 @@
+ /* Reset básico */
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        background: linear-gradient(135deg, #4e8ef7, #2c63ff);
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        color: #fff;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        align-items: center;
+        justify-content: center;
+      }
+
+      section {
+        background-color: rgba(255, 255, 255, 0.15);
+        padding: 20px 40px;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        text-align: center;
+        width: 320px;
+        margin-bottom: 20px;
+      }
+
+      section h1 {
+        margin: 0;
+        font-weight: 700;
+        font-size: 1.8rem;
+        letter-spacing: 1px;
+        text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+      }
+
+      div > div {
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 10px;
+        padding: 15px 20px;
+        width: 320px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      label {
+        font-weight: 600;
+        margin-bottom: 6px;
+        display: block;
+        font-size: 1rem;
+      }
+
+      input[type="number"] {
+        padding: 10px 12px;
+        border-radius: 8px;
+        border: none;
+        font-size: 1rem;
+        outline: none;
+        box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.1);
+        transition: box-shadow 0.3s ease;
+      }
+      input[type="number"]:focus {
+        box-shadow: inset 0 0 10px #2c63ff;
+      }
+
+      input[type="button"] {
+        cursor: pointer;
+        background: #2c63ff;
+        border: none;
+        padding: 12px;
+        font-size: 1rem;
+        border-radius: 8px;
+        color: white;
+        font-weight: 700;
+        box-shadow: 0 5px 15px rgba(44, 99, 255, 0.6);
+        transition: background 0.3s ease, box-shadow 0.3s ease;
+      }
+      input[type="button"]:hover {
+        background: #1a3db9;
+        box-shadow: 0 7px 20px rgba(26, 61, 185, 0.9);
+      }
+
+      textarea {
+        margin-top: 10px;
+        width: 100%;
+        height: 220px;
+        border-radius: 12px;
+        border: none;
+        padding: 15px;
+        font-size: 1rem;
+        font-family: "Courier New", Courier, monospace;
+        resize: none;
+        box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.2);
+      }
+
+      textarea::placeholder {
+        color: rgba(255, 255, 255, 0.7);
+        font-style: italic;
+      }
+
+      /* Responsividade simples */
+      @media (max-width: 400px) {
+        section,
+        div > div {
+          width: 90%;
+        }
+      }
+      textarea#resultado {
+        font-family: "Courier New", Courier, monospace;
+        white-space: pre-wrap;
+        line-height: 1.5;
+        padding: 15px;
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.15);
+        color: #fff;
+        box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.3);
+        overflow-y: auto;
+        resize: none;
+        width: 100%;
+        height: 250px;
+      }
+
+      textarea#resultado::placeholder {
+        color: rgba(255, 255, 255, 0.7);
+        font-style: italic;
+      }
+
+      /* Rolagem suave e visual mais moderno */
+      textarea#resultado::-webkit-scrollbar {
+        width: 8px;
+      }
+
+      textarea#resultado::-webkit-scrollbar-thumb {
+        background-color: rgba(255, 255, 255, 0.3);
+        border-radius: 10px;
+      }
+
+      textarea#resultado::-webkit-scrollbar-track {
+        background: rgba(0, 0, 0, 0.1);
+        border-radius: 10px;
+      }
